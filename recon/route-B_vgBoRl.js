@@ -1,0 +1,1 @@
+import{Ur as e}from"./index-CfFzbsl0.js";var t=e;export{t as component};
